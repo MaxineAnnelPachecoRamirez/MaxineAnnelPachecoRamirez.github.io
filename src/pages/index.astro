@@ -7,6 +7,8 @@ import BlogLatestPosts from '~/components/widgets/BlogLatestPosts.astro';
 import Publications from '~/components/widgets/Publications.astro';
 const metadata = {
   title: 'Maxine Annel Pacheco-Ramírez',
+  description:
+    'Maxine Annel Pacheco-Ramírez, PhD candidate at the University of Houston, uses EEG to decode how the brain responds to music, dance, art, and human connection.',
   ignoreTitleTemplate: true,
 };
 ---
@@ -21,11 +23,13 @@ const metadata = {
         text: 'LinkedIn',
         href: 'https://www.linkedin.com/in/annelpacheco/',
         icon: 'tabler:brand-linkedin',
+        target: '_blank',
       },
       {
         text: 'Google Scholar',
         href: 'https://scholar.google.com/citations?user=2HG3KP4AAAAJ&hl=en',
         icon: 'tabler:school',
+        target: '_blank',
       },
       {
         text: 'My projects',
@@ -38,18 +42,16 @@ const metadata = {
       <span class="text-accent dark:text-white highlight">Who am I?</span><br />
     </Fragment>
     <Fragment slot="subtitle">
-      <span class="hidden sm:inline">
-        <span class="font-semibold">I'm Maxine Annel Pacheco-Ramírez</span>, PhD Candidate at the
-        <span class="font-semibold">IUCRC BRAIN Center, University of Houston</span>, using EEG to decode how the brain
-        responds to music, dance, art, and human connection.
-        <br /><br />
-        My work has taken me from Geneva's UN AI for Good Summit to Bali's rice paddies, from MD Anderson Cancer Center to
-        Rice University. Along the way, I've published in Nature's <em>Scientific Data</em>, and led hands-on workshops training the next generation of engineers.
-        <br /><br />
-        <span class="text-sm text-gray-500 dark:text-gray-400">
-         B.Eng. Biomedical Engineering, Tecnológico de Monterrey (Highest GPA, Honorable Mention for
-          Academic Excellence)
-        </span>
+      <span class="font-semibold">I'm Maxine Annel Pacheco-Ramírez</span>, a PhD candidate at the
+      <span class="font-semibold">IUCRC BRAIN Center, University of Houston</span>, using EEG to decode how the brain
+      responds to music, dance, art, and human connection.
+      <br /><br />
+      My work has taken me from Geneva's UN AI for Good Summit to Bali's rice paddies, from MD Anderson Cancer Center to
+      Rice University. Along the way, I've published in <em>Scientific Data</em> (Nature Portfolio) and led hands-on
+      workshops training the next generation of engineers.
+      <br /><br />
+      <span class="text-sm text-gray-500 dark:text-gray-400">
+        B.Eng. Biomedical Engineering, Tecnológico de Monterrey (Highest GPA, Honorable Mention for Academic Excellence)
       </span>
     </Fragment>
   </Hero2>
@@ -60,7 +62,7 @@ const metadata = {
     title="Education"
     items={[
       {
-        title: `Ph.D. in Electrical and Computer Engineering <br /> <span class="font-normal">University of Houston</span> <br /> <span class="text-sm font-normal">2023 - 2028 (expected) · Qualifier passed Spring 2026 ✅</span>`,
+        title: `Ph.D. in Electrical and Computer Engineering <br /> <span class="font-normal">University of Houston</span> <br /> <span class="text-sm font-normal">2023 - 2029 (expected) · Qualifier passed Spring 2026 ✅</span>`,
         icon: 'tabler:school',
       },
       {
@@ -71,16 +73,17 @@ const metadata = {
     classes={{ container: 'max-w-3xl' }}
   />
   <Features2
+    id="contact"
     title="Contact"
     items={[
       {
         title: 'Phone',
-        description: '(832) 455-1363',
-        icon: 'tabler:headset',
+        description: '<a href="tel:+18324551363" class="underline">(832) 455-1363</a>',
+        icon: 'tabler:phone',
       },
       {
         title: 'Email',
-        description: 'mpachec4@cougarnet.uh.edu',
+        description: '<a href="mailto:mpachec4@cougarnet.uh.edu" class="underline">mpachec4@cougarnet.uh.edu</a>',
         icon: 'tabler:mail',
       },
       {
