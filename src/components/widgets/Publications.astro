@@ -6,7 +6,7 @@ interface Publication {
   authors: string;
   doi?: string;
   url?: string;
-  type: 'journal' | 'conference' | 'preprint';
+  type: 'journal' | 'conference' | 'preprint' | 'book';
 }
 
 interface Presentation {
@@ -22,7 +22,8 @@ const publications: Publication[] = [
     title: 'Wearable Biosensor Technology in Education: A Systematic Review',
     journal: 'Sensors',
     year: 2024,
-    authors: 'Hernández-Mustieles MA, Lima-Carmona YE, Pacheco-Ramírez MA, et al.',
+    authors:
+      'Hernández-Mustieles MA, Lima-Carmona YE, Pacheco-Ramírez MA, Mendoza-Armenta AA, Romero-Gómez JE, Cruz-Gómez CF, Rodríguez-Alvarado DC, Arceo A, Cruz-Garza JG, Ramírez-Moreno MA, Lozoya-Santos JJ',
     doi: '10.3390/s24082437',
     url: 'https://www.mdpi.com/1424-8220/24/8/2437',
     type: 'journal',
@@ -49,11 +50,33 @@ const publications: Publication[] = [
   },
   {
     title: 'An Artistic BCI–GenAI System Enabling Real-Time Co-creation in Balinese Performance',
-    journal: 'International Workshop on Creative AI for Live Interactive Performances',
+    journal: 'International Workshop on Creative AI for Live Interactive Performances (CLIP 2026), Springer',
     year: 2026,
-    authors: 'Aguilar-Herrera AJ, Hernández-Aguado CO, Monarres-Sokolovskaya JA, et al.',
-    url: 'https://scholar.google.com/citations?user=2HG3KP4AAAAJ&hl=en',
+    authors:
+      'Aguilar-Herrera AJ, Hernández-Aguado CO, Monarres-Sokolovskaya JA, Pacheco-Ramírez MA, Khaleghian B, Grassi E, Desiari MA, Sadguna IGMI, Lesmana CBJ, Brandt A, Contreras-Vidal JL',
+    doi: '10.1007/978-3-032-16893-1_2',
+    url: 'https://link.springer.com/chapter/10.1007/978-3-032-16893-1_2',
     type: 'conference',
+  },
+  {
+    title: 'Understanding the Creative Brain in Action',
+    journal: 'Book chapter in The EEG Handbook, Springer',
+    year: 2026,
+    authors: 'Aguilar-Herrera AJ, Pacheco-Ramírez MA, Lima-Carmona YE, Sánchez-Rodríguez L, Contreras-Vidal JL',
+    doi: '10.1007/978-3-032-20450-9_30',
+    url: 'https://link.springer.com/chapter/10.1007/978-3-032-20450-9_30',
+    type: 'book',
+  },
+  {
+    title:
+      'Descriptor: Mobile Brain-Body Imaging Recordings of Professional Musicians During Live Concerts (MoBI-Music)',
+    journal: 'IEEE Data Descriptions',
+    year: 2026,
+    authors:
+      'Pacheco-Ramírez MA, Klatka A, Aguilar-Herrera AJ, Lima-Carmona YE, Sánchez-Rodríguez L, Das D, Alvarez-Portillo PS, Lang FF, Beus S, Kaplan D, Rui M, Contreras-Vidal JL',
+    doi: '10.1109/IEEEDATA.2026.3738517',
+    url: 'https://doi.org/10.1109/IEEEDATA.2026.3738517',
+    type: 'journal',
   },
 ];
 
@@ -338,7 +361,7 @@ const { title = 'Publications', id } = Astro.props;
               <div class="flex-shrink-0">
                 <span
                   class={`inline-flex items-center justify-center w-12 h-12 rounded-lg text-white font-bold text-sm
-                ${pub.type === 'journal' ? 'bg-purple-600' : pub.type === 'conference' ? 'bg-blue-600' : 'bg-gray-600'}`}
+                ${pub.type === 'journal' ? 'bg-purple-600' : pub.type === 'conference' ? 'bg-blue-600' : pub.type === 'book' ? 'bg-emerald-600' : 'bg-gray-600'}`}
                 >
                   {pub.year.toString().slice(-2)}
                 </span>
